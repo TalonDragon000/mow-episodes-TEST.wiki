@@ -1,1 +1,3 @@
-<note> *This is a work in progress. Last update: 10/29/2024
+<note> *This is a work in progress. Check back often for updates.
+
+Made with ❤️ by @TalonDragon000
