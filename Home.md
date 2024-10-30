@@ -1,4 +1,4 @@
-# Welcome to the mow-episodes-TEST wiki!
+# Welcome!
 
 I'll be adding some important notes and comments in this wiki with regards to the development side of this MOW. 
 This is especially helpful for any personal changes I'll be making to the game compared to Dan's main repo. 
